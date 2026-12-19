@@ -11,7 +11,7 @@ Expected CSV schema (--input <path_to_csv>):
     Option A (raw 5 load indicators -> 1%-99% winsorization, Z-score, and 2D PCA):
         - log_mean_E     : log10(mean monthly electricity consumption + 1)
         - log_mean_C     : log10(mean contract capacity + 1)
-        - log_util_proxy : log(1 + mean_E / mean_C)
+        - log_util_proxy : log(1 + mean_E / (mean_C+1))
         - min_max_cal    : annual baseload stability min_tau q_tau / max_tau q_tau
         - summer_share   : June-September electricity share sum_{tau=6}^9 q_tau
     Option B (precomputed PCA coordinates):
