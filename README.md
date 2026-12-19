@@ -2,7 +2,7 @@
 
 Official Python implementation of the proposed Relation-Based Clustering Ensemble (RCE) framework for the manuscript:
 
-> **Ensemble Clustering with Diameter-Scaled Similarities and Entropy-Based Cluster Weights**
+> **Entropy Weighting and Graded Similarity for Ensemble Clustering**
 
 This repository provides the complete implementation of **Algorithms 1–4**:
 - **Algorithm 1**: Diameter-normalized exponential within-cluster similarity and seven-criterion entropy weighting to construct the weighted ensemble matrix $A$.
